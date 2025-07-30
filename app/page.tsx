@@ -1,178 +1,24 @@
-import Image from 'next/image';
-
-// NOTE: It is not necessary to create a new component for the icons, but it helps to keep the code clean.
-const FeatureIcon = ({ src, alt }: { src: string; alt: string }) => (
-  <div className="bg-[#0D2C4D] text-white rounded-full p-3 mb-4 inline-flex">
-    <Image src={src} alt={alt} width={24} height={24} />
-  </div>
-);
-
 export default function Home() {
   return (
-    <>
+    <main className="flex min-h-screen flex-col items-center justify-between p-24">
       {/* Hero Section */}
-      <section className="container mx-auto flex items-center justify-center text-center py-20 px-4">
+      <section className="container mx-auto flex flex-col items-center justify-center text-center py-20 px-4">
         <h1 className="text-4xl md:text-5xl font-bold max-w-4xl leading-tight font-poppins">
           Engenharia de Alta Performance para Ativos Complexos: Maximizando
           Eficiência, Reduzindo Custos.
         </h1>
+        <h2 className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto my-8 font-inter">
+          Unimos a expertise da engenharia consultiva com o poder da
+          inteligência artificial para otimizar seus projetos e operações,
+          garantindo resultados superiores e mensuráveis.
+        </h2>
+        <a
+          href="/contato"
+          className="bg-[#D97706] hover:bg-orange-500 text-white font-bold py-4 px-8 rounded-lg text-xl transition-colors"
+        >
+          Agende uma Análise Estratégica
+        </a>
       </section>
-
-      {/* Augmented Engineering Features Section */}
-      <section className="bg-[#F4F6F8] py-20 px-4">
-        <div className="container mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4 font-poppins">
-            Engenharia de Precisão, Potencializada por Tecnologia
-          </h2>
-          <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-12 font-inter">
-            Unimos a expertise da engenharia consultiva com o poder da inteligência artificial para otimizar seus projetos e operações, garantindo resultados superiores e mensuráveis.
-          </p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {/* Feature 1 */}
-            <div className="bg-white p-8 rounded-lg shadow-md text-center">
-              <FeatureIcon src="/tools.svg" alt="Tools Icon" />
-              <h3 className="text-2xl font-bold mb-2 font-poppins">Consultoria de Engenharia Especializada</h3>
-              <p className="text-gray-600 font-inter">
-                Análises técnicas aprofundadas e soluções de engenharia para desafios complexos em grandes obras e ativos industriais.
-              </p>
-            </div>
-            {/* Feature 2 */}
-            <div className="bg-white p-8 rounded-lg shadow-md text-center">
-              <FeatureIcon src="/brain.svg" alt="Brain Icon" />
-              <h3 className="text-2xl font-bold mb-2 font-poppins">Desenvolvimento de Ferramentas com IA</h3>
-              <p className="text-gray-600 font-inter">
-                Criação de softwares e dashboards personalizados que utilizam IA para prever cenários, otimizar processos e automatizar tarefas.
-              </p>
-            </div>
-            {/* Feature 3 */}
-            <div className="bg-white p-8 rounded-lg shadow-md text-center">
-              <FeatureIcon src="/chart.svg" alt="Chart Icon" />
-              <h3 className="text-2xl font-bold mb-2 font-poppins">Foco em Resultados Mensuráveis</h3>
-              <p className="text-gray-600 font-inter">
-                Nosso compromisso é com a entrega de valor tangível, com indicadores claros de performance, redução de custos e aumento de eficiência.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Featured Projects Section */}
-      <section className="py-20 px-4">
-        <div className="container mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4 font-poppins">
-            Projetos que Geram Resultados Mensuráveis
-          </h2>
-          <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-12 font-inter">
-            Conheça alguns dos projetos onde nossa abordagem inovadora fez a diferença.
-          </p>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
-            {/* Project 1 */}
-            <div className="border rounded-lg shadow-sm overflow-hidden flex flex-col">
-              <Image
-                src="https://via.placeholder.com/400x250/0D2C4D/FFFFFF?text=SGF-Obras"
-                alt="Projeto SGF-Obras"
-                width={400}
-                height={250}
-                className="w-full h-48 object-cover"
-              />
-              <div className="p-6 flex flex-col flex-grow">
-                <h3 className="text-2xl font-bold mb-2 font-poppins">SGF-Obras</h3>
-                <p className="text-gray-600 mb-4 flex-grow font-inter">
-                  Sistema de Gestão Financeira para grandes obras, centralizando o controle de custos e projeções.
-                </p>
-                <a href="#" className="mt-auto bg-[#D97706] text-white font-bold py-2 px-4 rounded text-center hover:bg-orange-500 transition-colors">
-                  Ver Estudo de Caso
-                </a>
-              </div>
-            </div>
-            {/* Project 2 */}
-            <div className="border rounded-lg shadow-sm overflow-hidden flex flex-col">
-              <Image
-                src="https://via.placeholder.com/400x250/0D2C4D/FFFFFF?text=PGM"
-                alt="Projeto PGM"
-                width={400}
-                height={250}
-                className="w-full h-48 object-cover"
-              />
-              <div className="p-6 flex flex-col flex-grow">
-                <h3 className="text-2xl font-bold mb-2 font-poppins">PGM</h3>
-                <p className="text-gray-600 mb-4 flex-grow font-inter">
-                  Plataforma de Gerenciamento de Metas que alinha as equipes aos objetivos estratégicos da empresa.
-                </p>
-                <a href="#" className="mt-auto bg-[#D97706] text-white font-bold py-2 px-4 rounded text-center hover:bg-orange-500 transition-colors">
-                  Ver Estudo de Caso
-                </a>
-              </div>
-            </div>
-            {/* Project 3 */}
-            <div className="border rounded-lg shadow-sm overflow-hidden flex flex-col">
-              <Image
-                src="https://via.placeholder.com/400x250/0D2C4D/FFFFFF?text=GIP"
-                alt="Projeto GIP"
-                width={400}
-                height={250}
-                className="w-full h-48 object-cover"
-              />
-              <div className="p-6 flex flex-col flex-grow">
-                <h3 className="text-2xl font-bold mb-2 font-poppins">GIP</h3>
-                <p className="text-gray-600 mb-4 flex-grow font-inter">
-                  Gestão Integrada de Processos para otimização de fluxos de trabalho e aumento da produtividade.
-                </p>
-                <a href="#" className="mt-auto bg-[#D97706] text-white font-bold py-2 px-4 rounded text-center hover:bg-orange-500 transition-colors">
-                  Ver Estudo de Caso
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* About Me Summary Section */}
-      <section className="bg-[#F4F6F8] py-20 px-4">
-        <div className="container mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-          <div className="flex justify-center">
-            <Image
-              src="https://via.placeholder.com/400x400/0D2C4D/FFFFFF?text=Foto+Profissional"
-              alt="Foto Profissional"
-              width={400}
-              height={400}
-              className="rounded-lg shadow-lg"
-            />
-          </div>
-          <div className="text-center md:text-left">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4 font-poppins">
-              O Engenheiro, Gestor e Inovador por Trás da Transformação
-            </h2>
-            <p className="text-lg text-gray-600 mb-6 font-inter">
-              Com mais de uma década de experiência em engenharia de alta complexidade e gestão de projetos, minha missão é aplicar uma visão estratégica e inovadora para resolver os desafios mais exigentes da indústria. Acredito que a tecnologia é a maior aliada da engenharia moderna.
-            </p>
-            <a
-              href="/sobre"
-              className="bg-transparent border-2 border-[#0D2C4D] text-[#0D2C4D] font-bold py-3 px-6 rounded hover:bg-[#0D2C4D] hover:text-white transition-colors"
-            >
-              Conheça minha trajetória
-            </a>
-          </div>
-        </div>
-      </section>
-
-      {/* Final CTA Section */}
-      <section className="bg-[#0D2C4D] text-white py-20 px-4">
-        <div className="container mx-auto text-center">
-          <h2 className="text-3xl md:text-5xl font-bold mb-4 font-poppins">
-            Pronto para Transformar Sua Operação?
-          </h2>
-          <p className="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto mb-8 font-inter">
-            Vamos conversar sobre como a engenharia aumentada pode levar seus projetos a um novo patamar de eficiência e controle.
-          </p>
-          <a
-            href="/contato"
-            className="bg-[#D97706] hover:bg-orange-500 text-white font-bold py-4 px-8 rounded-lg text-xl transition-colors"
-          >
-            Entre em Contato
-          </a>
-        </div>
-      </section>
-    </>
+    </main>
   );
 }
