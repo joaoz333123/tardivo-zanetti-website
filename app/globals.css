@@ -1,17 +1,13 @@
+/* FILE: app/globals.css */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 body {
-  color: #1F2937; /* Charcoal Gray */
   font-family: var(--font-inter);
+  color: #1F2937; /* Charcoal Gray */
 }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
+h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-poppins);
 }
