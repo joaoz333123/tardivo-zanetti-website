@@ -182,6 +182,56 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* About Me Section */}
+      <section className="bg-[#F4F6F8] py-20 px-4">
+        <div className="container mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+          {/* Image Column */}
+          <div className="w-full h-auto bg-gray-300 rounded-lg aspect-[3/4]"></div>
+
+          {/* Text Column */}
+          <div className="text-left">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4 font-poppins">
+              O Engenheiro, Gestor e Inovador por Trás dos Resultados
+            </h2>
+            <p className="text-lg text-gray-600 mb-8 font-inter">
+              Com mais de 15 anos de experiência, uno a precisão da engenharia
+              de campo, a visão estratégica de negócios de MBAs pela FGV e USP,
+              e a paixão por tecnologia para criar soluções que geram valor
+              real. Minha abordagem combina análise técnica aprofundada com o
+              desenvolvimento de ferramentas digitais e dashboards inteligentes,
+              sempre com foco em otimizar processos, reduzir custos e maximizar
+              a eficiência dos seus ativos.
+            </p>
+            <a
+              href="/sobre"
+              className="bg-transparent hover:bg-[#D97706] text-[#D97706] font-bold hover:text-white py-3 px-6 border border-[#D97706] rounded-lg transition-colors"
+            >
+              Conheça minha trajetória
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* Final CTA Section */}
+      <section className="bg-[#0D2C4D] text-white py-20 px-4">
+        <div className="container mx-auto text-center">
+          <h2 className="text-4xl md:text-5xl font-bold mb-4 font-poppins">
+            Pronto para Transformar Sua Operação?
+          </h2>
+          <p className="text-lg md:text-xl max-w-3xl mx-auto mb-8 font-inter">
+            Vamos conversar sobre como a engenharia estratégica e as soluções de
+            IA personalizadas podem reduzir seus custos, aumentar a eficiência e
+            preparar seus ativos para o futuro.
+          </p>
+          <a
+            href="/contato"
+            className="bg-[#D97706] hover:bg-orange-500 text-white font-bold py-4 px-12 rounded-lg text-xl transition-colors"
+          >
+            Entre em Contato
+          </a>
+        </div>
+      </section>
     </main>
   );
 }
