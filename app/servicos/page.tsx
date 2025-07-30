@@ -2,13 +2,13 @@ import { Check } from 'lucide-react';
 
 const ServiceCard = ({ title, description, deliverables }: { title: string; description: string; deliverables: string[] }) => (
   <div className="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
-    <h3 className="text-2xl font-bold text-[#0D2C4D] mb-4">{title}</h3>
+    <h3 className="font-display text-2xl font-bold text-brand-primary mb-4">{title}</h3>
     <p className="text-gray-600 mb-6">{description}</p>
-    <h4 className="text-lg font-semibold text-[#0D2C4D] mb-3">Principais Entregáveis:</h4>
+    <h4 className="font-display text-lg font-semibold text-brand-primary mb-3">Principais Entregáveis:</h4>
     <ul className="space-y-2">
       {deliverables.map((item, index) => (
         <li key={index} className="flex items-start">
-          <Check className="text-[#D97706] w-5 h-5 mr-3 mt-1 flex-shrink-0" />
+          <Check className="text-brand-accent w-5 h-5 mr-3 mt-1 flex-shrink-0" />
           <span className="text-gray-700">{item}</span>
         </li>
       ))}
@@ -65,7 +65,7 @@ const ServicosPage = () => {
       {/* Page Header */}
       <section className="bg-white py-16 px-4">
         <div className="container mx-auto text-center">
-          <h1 className="text-4xl md:text-5xl font-bold text-[#0D2C4D]">
+          <h1 className="font-display text-4xl md:text-5xl font-bold text-brand-primary">
             Soluções de Engenharia para um Mundo Complexo
           </h1>
           <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mt-4">
@@ -75,7 +75,7 @@ const ServicosPage = () => {
       </section>
 
       {/* Services Grid */}
-      <section className="bg-[#F4F6F8] py-20 px-4">
+      <section className="bg-brand-light py-20 px-4">
         <div className="container mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {services.map((service, index) => (

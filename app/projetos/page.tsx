@@ -10,18 +10,18 @@ const ProjectCard = ({ title, imageUrl, problem, solution, results }: { title: s
       className="w-full h-64 object-cover"
     />
     <div className="p-8">
-      <h3 className="text-3xl font-bold text-[#0D2C4D] mb-6">{title}</h3>
+      <h3 className="font-display text-3xl font-bold text-brand-primary mb-6">{title}</h3>
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
         <div>
-          <h4 className="text-xl font-bold text-[#D97706] mb-2">Problema</h4>
+          <h4 className="font-display text-xl font-bold text-brand-accent mb-2">Problema</h4>
           <p className="text-gray-700">{problem}</p>
         </div>
         <div>
-          <h4 className="text-xl font-bold text-[#D97706] mb-2">Solução</h4>
+          <h4 className="font-display text-xl font-bold text-brand-accent mb-2">Solução</h4>
           <p className="text-gray-700">{solution}</p>
         </div>
         <div>
-          <h4 className="text-xl font-bold text-[#D97706] mb-2">Resultados</h4>
+          <h4 className="font-display text-xl font-bold text-brand-accent mb-2">Resultados</h4>
           <p className="text-gray-700">{results}</p>
         </div>
       </div>
@@ -59,7 +59,7 @@ const ProjetosPage = () => {
       {/* Page Header */}
       <section className="bg-white py-16 px-4">
         <div className="container mx-auto text-center">
-          <h1 className="text-4xl md:text-5xl font-bold text-[#0D2C4D]">
+          <h1 className="font-display text-4xl md:text-5xl font-bold text-brand-primary">
             Estudos de Caso: Engenharia Aplicada a Resultados
           </h1>
           <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mt-4">
@@ -69,7 +69,7 @@ const ProjetosPage = () => {
       </section>
 
       {/* Projects Section */}
-      <section className="bg-[#F4F6F8] py-20 px-4">
+      <section className="bg-brand-light py-20 px-4">
         <div className="container mx-auto">
           {projects.map((project, index) => (
             <ProjectCard
