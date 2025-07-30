@@ -5,9 +5,9 @@ const SobrePage = () => {
   return (
     <>
       {/* Page Header */}
-      <section className="bg-[#F4F6F8] py-16 px-4">
+      <section className="bg-brand-light py-16 px-4">
         <div className="container mx-auto text-center">
-          <h1 className="text-4xl md:text-5xl font-bold text-[#0D2C4D]">
+          <h1 className="font-display text-4xl md:text-5xl font-bold text-brand-primary">
             Engenharia que Gera Valor e Segurança
           </h1>
         </div>
@@ -18,7 +18,7 @@ const SobrePage = () => {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
           {/* Main Column */}
           <div className="lg:col-span-2">
-            <h2 className="text-3xl font-bold text-[#0D2C4D] mb-6">
+            <h2 className="font-display text-3xl font-bold text-brand-primary mb-6">
               Minha Trajetória Profissional
             </h2>
             <div className="space-y-6 text-lg text-gray-700">
@@ -47,30 +47,30 @@ const SobrePage = () => {
                 height={400}
                 className="rounded-lg mb-6 w-full"
               />
-              <blockquote className="border-l-4 border-[#D97706] pl-4 italic text-gray-600">
+              <blockquote className="border-l-4 border-brand-accent pl-4 italic text-gray-600">
                 &quot;Minha missão é aplicar uma visão estratégica e inovadora para resolver os desafios mais exigentes da indústria, usando a tecnologia como a maior aliada da engenharia moderna.&quot;
               </blockquote>
             </div>
 
             <div className="bg-white p-6 rounded-lg shadow-md">
-              <h3 className="text-2xl font-bold text-[#0D2C4D] mb-4">
+              <h3 className="font-display text-2xl font-bold text-brand-primary mb-4">
                 Credenciais e Formação
               </h3>
               <ul className="space-y-3 text-gray-700">
                 <li className="flex items-start">
-                  <CheckCircle className="text-[#D97706] w-5 h-5 mr-3 mt-1 flex-shrink-0" />
+                  <CheckCircle className="text-brand-accent w-5 h-5 mr-3 mt-1 flex-shrink-0" />
                   <span>Engenheiro Mecânico - Universidade Federal de Itajubá (UNIFEI)</span>
                 </li>
                 <li className="flex items-start">
-                  <CheckCircle className="text-[#D97706] w-5 h-5 mr-3 mt-1 flex-shrink-0" />
+                  <CheckCircle className="text-brand-accent w-5 h-5 mr-3 mt-1 flex-shrink-0" />
                   <span>MBA em Gestão de Projetos - Fundação Getulio Vargas (FGV)</span>
                 </li>
                 <li className="flex items-start">
-                  <CheckCircle className="text-[#D97706] w-5 h-5 mr-3 mt-1 flex-shrink-0" />
+                  <CheckCircle className="text-brand-accent w-5 h-5 mr-3 mt-1 flex-shrink-0" />
                   <span>Especialização em Data Science e IA - Digital House</span>
                 </li>
                 <li className="flex items-start">
-                  <CheckCircle className="text-[#D97706] w-5 h-5 mr-3 mt-1 flex-shrink-0" />
+                  <CheckCircle className="text-brand-accent w-5 h-5 mr-3 mt-1 flex-shrink-0" />
                   <span>Certificação PMP® (Project Management Professional)</span>
                 </li>
               </ul>
