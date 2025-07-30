@@ -110,6 +110,78 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Featured Projects Section */}
+      <section className="bg-white py-20 px-4">
+        <div className="container mx-auto text-center">
+          <h2 className="text-3xl md:text-4xl font-bold mb-4 font-poppins">
+            Projetos que Geram Resultados Mensuráveis
+          </h2>
+          <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-12 font-inter">
+            Conheça na prática como a engenharia estratégica e a tecnologia
+            impactam a eficiência e o resultado de ativos complexos.
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+            {/* Project Card 1 */}
+            <div className="border rounded-lg overflow-hidden shadow-sm hover:shadow-xl transition-shadow">
+              <div className="bg-gray-300 aspect-video"></div>
+              <div className="p-6">
+                <h3 className="text-xl font-bold mb-2 font-poppins">
+                  Sistema de Gestão Financeira de Obras
+                </h3>
+                <p className="text-gray-600 font-inter mb-4">
+                  Como um sistema customizado eliminou o caos financeiro e gerou
+                  uma economia de R$60.000/ano.
+                </p>
+                <a
+                  href="#"
+                  className="bg-[#D97706] hover:bg-orange-500 text-white font-bold py-2 px-4 rounded transition-colors"
+                >
+                  Ver Estudo de Caso
+                </a>
+              </div>
+            </div>
+            {/* Project Card 2 */}
+            <div className="border rounded-lg overflow-hidden shadow-sm hover:shadow-xl transition-shadow">
+              <div className="bg-gray-300 aspect-video"></div>
+              <div className="p-6">
+                <h3 className="text-xl font-bold mb-2 font-poppins">
+                  Plataforma de Gestão de Manutenção (PWA)
+                </h3>
+                <p className="text-gray-600 font-inter mb-4">
+                  De 16 horas a 10 minutos: como um aplicativo web revolucionou a
+                  gestão de manutenção crítica.
+                </p>
+                <a
+                  href="#"
+                  className="bg-[#D97706] hover:bg-orange-500 text-white font-bold py-2 px-4 rounded transition-colors"
+                >
+                  Ver Estudo de Caso
+                </a>
+              </div>
+            </div>
+            {/* Project Card 3 */}
+            <div className="border rounded-lg overflow-hidden shadow-sm hover:shadow-xl transition-shadow">
+              <div className="bg-gray-300 aspect-video"></div>
+              <div className="p-6">
+                <h3 className="text-xl font-bold mb-2 font-poppins">
+                  Plataforma de Inteligência Pericial
+                </h3>
+                <p className="text-gray-600 font-inter mb-4">
+                  Como uma ferramenta digital reduziu o risco processual e gerou
+                  uma economia de R$48.000/ano em eficiência.
+                </p>
+                <a
+                  href="#"
+                  className="bg-[#D97706] hover:bg-orange-500 text-white font-bold py-2 px-4 rounded transition-colors"
+                >
+                  Ver Estudo de Caso
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
   );
 }
